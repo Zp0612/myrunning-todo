@@ -1,0 +1,2 @@
+include ':capacitor-android'
+project(':capacitor-android').projectDir = new File('D:/lzp/myrunning-todo/client/node_modules/@capacitor/android/capacitor')
